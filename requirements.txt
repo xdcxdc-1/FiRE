@@ -1,0 +1,18 @@
+# FiRE experiment environment (Linux, CUDA 12.8).
+# Install PyTorch and FlashAttention build prerequisites first. See README.md.
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.7.1+cu128
+transformers==4.44.2
+tokenizers==0.19.1
+accelerate==0.34.2
+flash-attn==2.8.3
+numpy==1.26.4
+
+# LongBench scoring
+fuzzywuzzy==0.18.0
+Levenshtein==0.27.5
+rouge==1.0.1
+
+# Imported by the reference LongBench scripts. Versions were not recorded.
+jieba
+tqdm
